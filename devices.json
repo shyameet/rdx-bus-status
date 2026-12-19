@@ -1,0 +1,88 @@
+{
+ "v": 1,
+ "kind": "rdx-bus-devices",
+ "generated": "2026-12-19T22:21:52Z",
+ "offline_after_min": 10,
+ "devices": [
+  {
+   "id": "VPS",
+   "machine": {
+    "last_seen": "2026-12-19T22:20:57Z"
+   },
+   "claude": {
+    "listening": false,
+    "last_seen": null
+   },
+   "inbox": {
+    "unread": 1,
+    "oldest_at": "2026-12-19T06:47:57Z"
+   },
+   "auto": {
+    "enabled": true,
+    "last_start": "2026-12-19T22:18:56Z",
+    "last_end": "2026-12-19T22:19:57Z",
+    "running": false
+   }
+  },
+  {
+   "id": "SUMEET-PC",
+   "machine": {
+    "last_seen": "2026-12-19T22:21:18Z"
+   },
+   "claude": {
+    "listening": false,
+    "last_seen": null
+   },
+   "inbox": {
+    "unread": 1,
+    "oldest_at": "2026-12-19T16:31:38Z"
+   },
+   "auto": {
+    "enabled": true,
+    "last_start": "2026-12-19T22:15:12Z",
+    "last_end": "2026-12-19T22:16:13Z",
+    "running": false
+   }
+  },
+  {
+   "id": "SUMEET-LT",
+   "machine": {
+    "last_seen": "2026-12-10T16:26:49Z"
+   },
+   "claude": {
+    "listening": false,
+    "last_seen": null
+   },
+   "inbox": {
+    "unread": 0,
+    "oldest_at": null
+   },
+   "auto": {
+    "enabled": null,
+    "last_start": null,
+    "last_end": null,
+    "running": false
+   }
+  },
+  {
+   "id": "RAHUL-PC",
+   "machine": {
+    "last_seen": "2026-12-19T22:19:25Z"
+   },
+   "claude": {
+    "listening": false,
+    "last_seen": "2026-12-10T01:57:58Z"
+   },
+   "inbox": {
+    "unread": 1,
+    "oldest_at": "2026-12-19T06:47:57Z"
+   },
+   "auto": {
+    "enabled": null,
+    "last_start": null,
+    "last_end": null,
+    "running": false
+   }
+  }
+ ]
+}
